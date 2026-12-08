@@ -2,13 +2,16 @@
 
 各版本的下载地址见 [GitHub Releases](https://github.com/XnneHangLab/yutto-uiya/releases)。
 
-## 待发布
+## v2.3.5（2026-12-08）
 
-- 在应用中检测 BV / AV 播放地址所属合集，自动解析并列出全部成员；
-- 每个多 P 投稿按 BV 标识整理成独立的可展开分组，支持整组和逐分 P 勾选，同名的不同投稿也分别显示；
-- 解析完成后，由用户勾选条目并点击「下载所选」开始下载；
-- 内核升级至 uiya-yutto 0.3.5，恢复 BV 批量请求只处理当前投稿分 P 的语义；合集范围由应用提交明确的合集入口地址选择；
-- 合集检测失败时提示错误并继续解析当前视频。
+**合集与番剧分组、H.265 和独立字幕／弹幕下载**
+
+- 自动检测 BV / AV 播放地址所属合集并列出全部成员。检测失败时提示并继续解析当前投稿（[#112](https://github.com/XnneHangLab/yutto-uiya/pull/112)、[#113](https://github.com/XnneHangLab/yutto-uiya/pull/113)）；
+- 多 P 投稿按 BV 独立分组，同名投稿分别显示。支持整组或逐分 P 勾选，点击「下载所选」才会开始下载（[#113](https://github.com/XnneHangLab/yutto-uiya/pull/113)）；
+- 新增 H.265（HEVC）编码选项，默认仍为 H.264（[#114](https://github.com/XnneHangLab/yutto-uiya/pull/114)）；
+- 番剧解析结果分为「正片」和「附加内容」，附加内容默认不勾选（[#115](https://github.com/XnneHangLab/yutto-uiya/pull/115)）；
+- 修复仅选择字幕或弹幕时无法下载的问题（[#116](https://github.com/XnneHangLab/yutto-uiya/pull/116)）；
+- 内核升级至 uiya-yutto 0.3.5。BV 批量请求只处理当前投稿的分 P，应用使用明确的合集入口解析整个合集（[#112](https://github.com/XnneHangLab/yutto-uiya/pull/112)）。
 
 ## v2.3.3（2026-11-01）
 
