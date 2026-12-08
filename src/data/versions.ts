@@ -7,22 +7,24 @@ export interface VersionEntry {
 }
 
 export const CURRENT_VERSION = {
-  version: 'v2.3.4',
-  date: '2026-11-02',
-  channel: '开发版',
-  summary: '完整解析所属合集，按多 P 投稿分组选择下载',
+  version: 'v2.3.5',
+  date: '2026-12-08',
+  channel: '正式版',
+  summary: '合集与番剧分组、H.265 和独立字幕／弹幕下载',
 };
 
 export const VERSION_TIMELINE: VersionEntry[] = [
   {
-    date: '2026-11-02',
-    version: 'v2.3.4',
-    badge: '开发中',
-    title: '合集解析与多 P 投稿分组',
+    date: '2026-12-08',
+    version: 'v2.3.5',
+    badge: '',
+    title: '合集与番剧分组、下载选项更新',
     highlights: [
-      '检测 BV / AV 播放地址所属合集，自动解析并列出全部成员',
-      '每个多 P 投稿显示为独立的可展开分组，支持整组或逐分 P 勾选后下载',
-      '合集检测失败时记录提示并继续解析当前视频',
+      '自动解析 BV / AV 播放地址所属合集，检测失败时继续解析当前视频',
+      '多 P 投稿独立分组，支持整组或逐分 P 勾选下载',
+      '番剧正片与附加内容分组，附加内容默认不勾选',
+      '新增 H.265（HEVC）编码选项，支持单独下载字幕或弹幕',
+      '内核升级至 uiya-yutto 0.3.5',
     ],
   },
   {
